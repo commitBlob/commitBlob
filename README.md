@@ -22,7 +22,7 @@
 # system spec — what this agent is actually for
 role:    AI Solution Architect · Lead Forward Deployed Engineer
 mission: take GenAI from "interesting demo" to "production service civil servants depend on"
-context: 11+ yrs software engineering · 2+ yrs shipping GenAI inside UK Government
+context: 13+ yrs software engineering · 3+ yrs shipping production GenAI across UK Government and insurance
 posture: secure-by-design · responsible AI · evidence over hype
 belief:  the differentiator isn't the model — it's how you build around it
 ```
@@ -31,23 +31,28 @@ belief:  the differentiator isn't the model — it's how you build around it
 
 I sit at the seam where **AI capability meets public-sector reality** — where a clever model has to survive security accreditation, real users, and a permanent secretary asking *"but does it actually work?"*
 
-Right now I'm embedded in **[DSIT's AI Engineering Lab](https://govuk-digital-backbone.github.io/aiengineeringlab_signpost/)** — the first UK Government programme to scale AI coding assistants (Claude Code, GitHub Copilot, Gemini, Kiro) across **1,000+ engineers** in departments including UKHSA, Home Office, HMRC, UKEF and NHS. I lead the Forward Deployed Engineers and own the adoption workstream end to end.
+Right now I'm an **Applied AI Architect at Foundation Risk Partners** (via Version 1), designing Small Business Renewals: **37,000 insurance renewals a year, 218 minutes saved per renewal**. We chose a 22-step deterministic rules engine over an agentic framework — auditability, cost and predictability beat novelty. I also serve as AI Tech Lead on a 9-week AI discovery for **Pest Control Partnership**: 21 use cases scored and costed down to a five-item board shortlist.
 
-Before that I took **Cafcass AI Scribe** from proof-of-concept to production: **1,500+ advisors, 80,000+ letters a month**, Gartner *Eye on Innovation* runner-up.
+Before that I led the Forward Deployed Engineers and the adoption workstream on **[DSIT's AI Engineering Lab](https://govuk-digital-backbone.github.io/aiengineeringlab_signpost/)** — the first UK Government programme to scale AI coding assistants (Claude Code, GitHub Copilot, Gemini, Kiro) across **3,000+ engineers in 46 departments**, including UKHSA, Home Office, HMRC, UKEF and NHS. Rated *Outstanding* in Q1 2026, Version 1's top band (0.5% of colleagues).
+
+And before that I took **Cafcass AI Scribe** from proof-of-concept to production: **1,500+ advisors, 80,000+ letters a month**, Gartner *Eye on Innovation* runner-up.
 
 ### `> what I'm known for`
 
 - 🧠 **The "prompt whisperer"** — I get more out of these tools than most, then give the patterns away.
-- 🤖 **MaroBot** — a Claude Skill grounded in my own review style, so my feedback scales beyond me. I stopped being the bottleneck by *building a version of myself*.
+- 🤖 **MaroBot** — a Claude Skill grounded in my own review style, so my feedback scales beyond me. I stopped being the bottleneck by *building a version of myself*. Its siblings (Adoption Assessment, Adoption Plan) saved ~180 hours of analysis across DSIT.
+- 🛠️ **Harness engineering** — a Claude Code harness that turns PRDs into solutions: context priming, spec-confidence checks, architecture, test strategy, pre-mortem, scoring.
 - 🏛️ **Government-grade AI** — ATRS, EU AI Act, NCSC, Cyber Essentials Plus, GDS Service Standard. The boring stuff that decides whether AI ships or dies.
 - 🔁 **See one, do one, teach one** — I lead by making other people independent, not indispensable to me.
 
 ### `> currently`
 
 ```diff
-+ Claude Certified Architect — first at Version 1 to earn it
-+ Scaling AI coding assistants across UK central government
++ Claude Certified Architect (Foundations + Professional) — first at Version 1
++ Applied AI architecture for insurance renewals at FRP
 + Authoring reusable Claude Skills as institutional capability, not personal hacks
++ Writing: "Not Slop" on Skills that pull their weight, and Skill Eval to score them
++ Prototyping GDS-MCP — an MCP server for accessible GOV.UK components
 ~ Always learning — the field moves weekly, so do I
 ```
 
@@ -66,7 +71,7 @@ Before that I took **Cafcass AI Scribe** from proof-of-concept to production: **
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-`RAG` · `agentic patterns` · `evals (cosine sim, ROUGE, readability)` · `guardrails` · `MLOps / LLMOps`
+`MCP` · `Claude Skills` · `RAG` · `agentic patterns` · `deterministic rules engines` · `evals (cosine sim, ROUGE, readability)` · `guardrails` · `MLOps / LLMOps`
 
 <br />
 
@@ -76,12 +81,12 @@ Before that I took **Cafcass AI Scribe** from proof-of-concept to production: **
 
 <div align="center">
 
-> *"His credibility in AI and architecture is strengthening the programme's technical direction and customer confidence in our capability."*
-> — John O'Neill, Tech Principal
+> *"His credibility in AI and architecture is helping strengthen the programme's technical direction and overall customer confidence."*
+> — John O'Neill, Tech Principal (Central Architecture), Version 1
 
 <br />
 
-**MSc Artificial Intelligence, University of Bath** · **Claude Certified Architect** · British Citizen · SC Cleared
+**MSc Artificial Intelligence, University of Bath** · **Claude Certified Architect (Foundations + Professional)** · British Citizen · SC Cleared
 
 <sub>Open to conversations about hard AI problems in regulated environments.</sub>
 
