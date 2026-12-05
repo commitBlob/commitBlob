@@ -8,7 +8,7 @@
 
 </p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/maro-398715a1/">
+  <a href="https://www.linkedin.com/in/maro-radovic/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
