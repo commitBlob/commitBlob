@@ -21,7 +21,7 @@
 ```yaml
 # system spec — what this agent is actually for
 role:    AI Solution Architect · Lead Forward Deployed Engineer
-mission: take GenAI from "interesting demo" to "production service civil servants depend on"
+mission: take GenAI from "interesting demo" to "production service the business depends on"
 context: 13+ yrs software engineering · 3+ yrs shipping production GenAI across UK Government and insurance
 posture: secure-by-design · responsible AI · evidence over hype
 belief:  the differentiator isn't the model — it's how you build around it
@@ -29,7 +29,7 @@ belief:  the differentiator isn't the model — it's how you build around it
 
 ### `> whoami`
 
-I sit at the seam where **AI capability meets public-sector reality** — where a clever model has to survive security accreditation, real users, and a permanent secretary asking *"but does it actually work?"*
+I sit at the seam where **AI capability meets business reality** — where a clever model has to survive messy data, real users, and a CFO asking *"but does it actually pay for itself?"*
 
 Right now I'm an **Applied AI Architect at Foundation Risk Partners** (via Version 1), designing Small Business Renewals: **37,000 insurance renewals a year, 218 minutes saved per renewal**. We chose a 22-step deterministic rules engine over an agentic framework — auditability, cost and predictability beat novelty. I also serve as AI Tech Lead on a 9-week AI discovery for **Pest Control Partnership**: 21 use cases scored and costed down to a five-item board shortlist.
 
@@ -42,7 +42,7 @@ And before that I took **Cafcass AI Scribe** from proof-of-concept to production
 - 🧠 **The "prompt whisperer"** — I get more out of these tools than most, then give the patterns away.
 - 🤖 **MaroBot** — a Claude Skill grounded in my own review style, so my feedback scales beyond me. I stopped being the bottleneck by *building a version of myself*. Its siblings (Adoption Assessment, Adoption Plan) saved ~180 hours of analysis across DSIT.
 - 🛠️ **Harness engineering** — a Claude Code harness that turns PRDs into solutions: context priming, spec-confidence checks, architecture, test strategy, pre-mortem, scoring.
-- 🏛️ **Government-grade AI** — ATRS, EU AI Act, NCSC, Cyber Essentials Plus, GDS Service Standard. The boring stuff that decides whether AI ships or dies.
+- 🏛️ **Production-grade AI** — auditability, determinism, cost control, plus a government-hardened grounding in ATRS, EU AI Act, NCSC and the GDS Service Standard. The boring stuff that decides whether AI ships or dies.
 - 🔁 **See one, do one, teach one** — I lead by making other people independent, not indispensable to me.
 
 ### `> currently`
